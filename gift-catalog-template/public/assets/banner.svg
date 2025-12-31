@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe6be"/>
+      <stop offset="1" stop-color="#f6bc6e"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd36a" stop-opacity=".9"/>
+      <stop offset=".6" stop-color="#ffb72f" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ff8b00" stop-opacity=".9"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="700" fill="url(#bg)"/>
+  <path d="M0 530 C280 480, 420 610, 800 560 C1120 520, 1260 600, 1600 550 L1600 700 L0 700 Z" fill="url(#wave)" opacity=".85"/>
+  <path d="M0 590 C280 540, 420 670, 800 620 C1120 580, 1260 660, 1600 610" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="6"/>
+  <g filter="url(#shadow)">
+    <text x="120" y="210" font-size="78" font-family="serif" fill="#c51f1f" font-weight="800">金马贺岁</text>
+    <text x="145" y="295" font-size="58" font-family="serif" fill="#c51f1f" font-weight="800">2026</text>
+    <text x="120" y="355" font-size="22" font-family="sans-serif" fill="#a21a1a" opacity=".9">新年快乐 · 万事如意 · 马到成功</text>
+  </g>
+  <g transform="translate(1080,150)">
+    <circle cx="160" cy="160" r="150" fill="#ffd8a1" opacity=".35"/>
+    <path d="M140 60 C220 40, 300 120, 260 210 C230 270, 160 300, 110 250 C70 210, 60 120, 140 60 Z"
+          fill="#f2b65b" opacity=".9"/>
+    <path d="M155 95 C210 85, 250 140, 230 200 C212 245, 160 260, 130 230 C105 205, 100 125, 155 95 Z"
+          fill="#fff" opacity=".25"/>
+    <text x="10" y="360" font-size="18" font-family="sans-serif" fill="#8a5b11" opacity=".9">（示例横幅，可替换成你的主KV图）</text>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8f6ff"/>
+      <stop offset="1" stop-color="#fff3e2"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="500" rx="28" fill="url(#g)"/>
+  <rect x="50" y="70" width="400" height="280" rx="18" fill="#ffffff" opacity=".75"/>
+  <path d="M90 320 L200 210 L280 290 L350 230 L410 320 Z" fill="#dbe9f7"/>
+  <circle cx="155" cy="170" r="26" fill="#dbe9f7"/>
+  <text x="50%" y="410" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#7a6a58">商品图占位（替换为真实图片）</text>
+</svg>
